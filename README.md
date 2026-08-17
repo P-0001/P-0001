@@ -5,4 +5,6 @@
 ![NodeJS](https://img.shields.io/badge/NodeJS-100%25-0E5D03)
 ![Golang](https://img.shields.io/badge/Golang-50%25-7fd5ea)
 
-# Freelance Developer, While Enrolled In College
+# Freelance Developer
+
+[![Tokscale Stats](https://tokscale.ai/api/embed/P-0001/svg?template=receipt&tokens=compact&cost=compact)](https://tokscale.ai/u/P-0001)
