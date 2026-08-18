@@ -7,4 +7,4 @@
 
 # Freelance Developer
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/P-0001/svg?template=receipt&tokens=compact&cost=compact)](https://tokscale.ai/u/P-0001)
+[![Tokscale Stats](https://tokscale.ai/api/embed/P-0001/svg?template=receipt&color=purple&graph=1&rank=percent&tokens=compact&cost=compact)](https://tokscale.ai/u/P-0001)
